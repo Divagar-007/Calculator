@@ -1,0 +1,28 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;   /* important */
+    margin: 0;
+    font-family: Arial;
+}
+
+#contain {
+    text-align: center;
+}
+
+input {
+    margin: 5px;
+}
+
+select {
+    margin: 5px;
+}
+
+button {
+    margin: 5px;
+}
+
+#result {
+    margin-top: 10px;
+}
